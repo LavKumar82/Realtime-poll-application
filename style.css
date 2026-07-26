@@ -1,0 +1,86 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+
+body { background: #eef2ff; color: #1e1b4b; }
+
+.navbar { background: #4338ca; color: #fff; padding: 1.2rem 2rem; }
+.navbar h1 { font-size: 1.4rem; }
+
+.container { max-width: 800px; margin: 2rem auto; padding: 0 1rem; display: flex; flex-direction: column; gap: 1.5rem; }
+
+.create-poll-section, .polls-section {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+h2 { margin-bottom: 1rem; color: #4338ca; display: flex; align-items: center; gap: 0.5rem; }
+
+.status-dot { width: 10px; height: 10px; border-radius: 50%; background: #10b981; display: inline-block; }
+.status-dot.offline { background: #ef4444; }
+
+.data-form { display: flex; flex-direction: column; gap: 0.7rem; }
+
+.data-form input {
+  padding: 0.6rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+#options-container { display: flex; flex-direction: column; gap: 0.5rem; }
+
+.data-form button {
+  padding: 0.6rem 1.2rem;
+  background: #4338ca;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+#add-option { background: #818cf8; }
+.data-form button:hover { opacity: 0.9; }
+
+.polls-list { display: flex; flex-direction: column; gap: 1.2rem; }
+
+.poll-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.poll-question { font-size: 1.05rem; font-weight: 600; margin-bottom: 0.8rem; }
+
+.poll-option-row { margin-bottom: 0.6rem; }
+
+.poll-option-btn {
+  width: 100%;
+  text-align: left;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #c7d2fe;
+  background: #eef2ff;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 0.3rem;
+}
+.poll-option-btn:hover { background: #e0e7ff; }
+.poll-option-btn:disabled { cursor: not-allowed; opacity: 0.7; }
+
+.bar-bg { background: #e5e7eb; border-radius: 6px; height: 10px; overflow: hidden; margin-top: 0.2rem; }
+.bar-fill { background: #4338ca; height: 100%; transition: width 0.4s ease; }
+
+.poll-meta { font-size: 0.8rem; color: #6b7280; margin-top: 0.6rem; display: flex; justify-content: space-between; }
+.poll-actions button {
+  border: none;
+  padding: 0.3rem 0.6rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  color: #fff;
+  margin-left: 0.3rem;
+}
+.close-btn { background: #f59e0b; }
+.delete-btn { background: #dc2626; }
+.closed-badge { color: #dc2626; font-weight: 600; }
